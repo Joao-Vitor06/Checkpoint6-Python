@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nome": "João Vitor",
+    "empresa": "CCAA",
+    "email": "joaovitor@gmail.com",
+    "criado_em": "27/10/2025 11:03:14"
+  },
+  {
+    "id": 2,
+    "nome": "Maria",
+    "empresa": "Fiap",
+    "email": "maria.fiap@fiap.com.br",
+    "criado_em": "27/10/2025 11:03:38"
+  },
+  {
+    "id": 3,
+    "nome": "rafael",
+    "empresa": "lacoste",
+    "email": "rafadalacoste@gmail.com",
+    "criado_em": "27/10/2025 11:03:57"
+  }
+]
